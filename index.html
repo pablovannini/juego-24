@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego del 24 - Cartas Españolas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎴 Juego del 24 - Cartas Españolas 🎴</h1>
+        
+        <div class="game-info">
+            <p>Usa las 4 cartas y las operaciones +, -, ×, ÷ para obtener 24</p>
+            <div class="suit-explanation">
+                <strong>Palos:</strong> 🍃 Bastos | 🍷 Copas | ⚔️ Espadas | 🪙 Oros
+            </div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-value" id="remainingCards">48</div>
+                <div>Cartas Restantes</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value" id="solvedCombinations">0</div>
+                <div>Combinaciones Resueltas</div>
+            </div>
+        </div>
+
+        <div class="cards-container" id="cardsContainer">
+            <!-- Las cartas se generarán aquí dinámicamente -->
+        </div>
+
+        <div class="input-area">
+            <textarea id="userInput" placeholder="Ingresa tu solución aquí... Ejemplo: (8 + 4) × (6 ÷ 2) o (10 - 9 + 3) x 6" disabled></textarea>
+            <br>
+            <button class="validate-btn" id="validateBtn" disabled>Validar Solución</button>
+        </div>
+
+        <div class="message info" id="message">
+            Presiona "Empezar Juego" para comenzar
+        </div>
+
+        <div class="solution" id="solution" style="display: none;">
+            <!-- La solución se mostrará aquí -->
+        </div>
+
+        <div class="examples">
+            <strong>Ejemplos de formato válido:</strong><br>
+            • (8 + 4) × 2<br>
+            • (10 - 9 + 3) x 6<br>
+            • 6 × 4 × 1<br>
+            • (10 - 2) × 3<br>
+            • Puedes usar × o x para multiplicación
+        </div>
+
+        <div class="controls">
+            <button id="startBtn">Empezar Juego</button>
+            <button id="drawBtn" disabled>Dar Cartas</button>
+            <button id="helpBtn" disabled>Ayuda</button>
+            <button id="reshuffleBtn" disabled>Volver a Repartir</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

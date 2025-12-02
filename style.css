@@ -1,0 +1,190 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #1e5c1e, #2d7a2d);
+    color: white;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 2.5em;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.game-info {
+    background: rgba(255,255,255,0.1);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 100px;
+    height: 150px;
+    background: white;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    color: black;
+    font-weight: bold;
+    position: relative;
+    border: 2px solid #8b4513;
+}
+
+.card-value {
+    font-size: 1.8em;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.card-suit {
+    font-size: 2.5em;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.controls {
+    margin: 20px 0;
+}
+
+button {
+    background: #8b4513;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    margin: 5px;
+    border-radius: 25px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #654321;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    background: #7f8c8d;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.message {
+    margin: 20px 0;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 1.1em;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.success {
+    background: rgba(46, 204, 113, 0.3);
+    border: 2px solid #2ecc71;
+}
+
+.error {
+    background: rgba(231, 76, 60, 0.3);
+    border: 2px solid #e74c3c;
+}
+
+.info {
+    background: rgba(52, 152, 219, 0.3);
+    border: 2px solid #3498db;
+}
+
+.input-area {
+    margin: 20px 0;
+}
+
+.input-area textarea {
+    width: 100%;
+    max-width: 500px;
+    height: 80px;
+    padding: 15px;
+    font-size: 1.2em;
+    border: 2px solid #8b4513;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.9);
+    resize: vertical;
+}
+
+.validate-btn {
+    background: #27ae60;
+    margin-top: 10px;
+}
+
+.validate-btn:hover {
+    background: #219a52;
+}
+
+.solution {
+    margin-top: 20px;
+    padding: 15px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+    font-family: monospace;
+    font-size: 1.2em;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    padding: 15px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-value {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #f1c40f;
+}
+
+.examples {
+    margin-top: 15px;
+    font-size: 0.9em;
+    color: #ecf0f1;
+    text-align: left;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.suit-explanation {
+    margin: 10px 0;
+    font-size: 0.9em;
+    color: #bdc3c7;
+}
